@@ -1,0 +1,7 @@
+fastapi>=0.115
+uvicorn>=0.30
+sqlalchemy>=2.0
+psycopg2-binary # if using PostgreSQL
+alembic # optional for migrations
+pytest
+httpx
